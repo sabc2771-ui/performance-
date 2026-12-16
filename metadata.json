@@ -1,0 +1,8 @@
+{
+  "name": "Black Coat Limousine — Driver COD Dashboard",
+  "description": "Live Google Sheets Cash on Delivery (COD) lookup, fleet summary, and executive reporting dashboard for Black Coat Limousine POCs in AED.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

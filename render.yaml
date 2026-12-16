@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: black-coat-cod-dashboard
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      # Set this in Render (not in this public repo) to auto-load the
+      # COD Ledger sheet for the supervisor.
+      - key: VITE_DEFAULT_SHEET_ID
+        sync: false
